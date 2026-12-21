@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Clockwork Conservatory — an escape room</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #0a1a1d radial-gradient(1200px 700px at 50% 30%, #17353a, #0a1a1d);
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif; color: #f3e9d2;
+  }
+  #wrap { text-align: center; padding: 12px; }
+  canvas {
+    width: min(1280px, 97vw);
+    height: auto;
+    aspect-ratio: 1280 / 800;
+    border: 2px solid #c9973f;
+    border-radius: 10px;
+    box-shadow: 0 24px 70px rgba(0,0,0,0.65), 0 0 0 6px rgba(201,151,63,0.12);
+    background: #10262a;
+  }
+  #help { margin-top: 10px; font-size: 15px; opacity: 0.85; }
+  #help b { color: #e8c476; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800" aria-label="The Clockwork Conservatory escape room game"></canvas>
+  <div id="help">
+    <b>Click</b> to examine and use &middot; select an inventory item, then click where it belongs &middot;
+    <b>Tab + Enter</b> keyboard play &middot; <b>H</b> hint &middot; <b>Esc</b> close panel &middot; <b>R</b> restart
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
